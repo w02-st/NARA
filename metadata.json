@@ -1,0 +1,8 @@
+{
+  "name": "NARA",
+  "description": "Project DT",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
